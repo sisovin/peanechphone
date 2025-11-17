@@ -1,0 +1,21 @@
+Build a comprehensive, modern MainDashboardLayout that shows a full‑width dashboard (4/4 grid) for authenticated users to manage their created apps. The layout is divided into two main grid columns:
+
+  + Design on the left side (1/4 - first grid column) is Sidebar shadcn with the Structure
+      A Sidebar component is composed of the following parts:
+      - SidebarProvider - Handles collapsible state. The sidebar that collapses to icons [icon(circle-chevron-right) at the right side of the sidebar.
+      - Sidebar - The sidebar container.
+      - SidebarHeader  - Sticky at the top  of the sidebar (Logo.png + PeanechPhone)														
+        - SidebarContent - Scrollable content.
+      - SidebarGroup - Section within the SidebarContent [icon(smartphone) + Apps | icon(multipleUsers) + Members | icon(iosTester) + iOS Testers | icon(appStore) + App Store Connect| icon (settings) +  Settings ] 
+      - SidebarTrigger - Trigger for the Sidebar.
+      - SidebarFooter - Sticky at bottom of the sidebar (Avatar + [shadcn wrapping m@example under shadcn], click this sidebar footer with a dropdown menu ([shadcn Team chevron-down, icon (circle-user-round) + My Account, seperator horizontal orientation, icon (log-out) +  Sign Out)
+	+ Design on the right (3/4 - second grid column) contains:
+      - A Full grid row: 3/4 on the left( [icon(search) + Search apps] |  [icon(circle-plus) + Tags] | [icon(circle-plus) + License Type] | [icon(circle-plus) ] | [icon(circle-plus) + Plan Status] | [icon(circle-plus) + My Access]) | 1/4 on the right ([icon(arrow-down-up) hover sort by] | [icon(grid-2x2) hover detailed] | [icon(grid-3x3) hover compact ])
+      - Horizontal orientation seperator
+      - 4 Grid colunm card per grid row and each card contains [Logo + (ShopHub - Modern E-Commerce St wrapping Free under ShopHub) |  description (A polished, conversion-focused product listing experience inspired by premium brands (think Nike / high-end Shopify themes). Built with TypeScript and a component-first design system to deliver a fast, accessible, and delightful shopping surface — mobile-first, responsive, and animation-rich.) | [icon(apple)  com.peanech.ios.xxxxxxx] | icon(android) com.peanech.android.xxxxxxx] | [icon(user) You are an admin] |  [icon(multipleUsers) 1 member]
+      --
+      --
+      [Button -  icon(square-pen) + Edit]         Last saved 2 days ago
+    Each card with rounded-corner - displays four cards thumnail per grid row
+
+    "PeanechPhone is website platform to convert all kinds of website to the mobile app in both iOS and android"
