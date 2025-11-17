@@ -200,9 +200,9 @@ export function MainDashboardLayout() {
     <SidebarProvider>
       <div className="flex h-screen w-full">
         {/* Sidebar - 1/4 width */}
-        <Sidebar collapsible="icon" className="border-r">
+        <Sidebar collapsible="icon" className="border-r bg-gray-950 text-white">
           {/* Sidebar Header - Sticky at top */}
-          <SidebarHeader className="sticky top-0 z-10 border-b bg-background p-4">
+          <SidebarHeader className="sticky top-0 z-10 border-b border-gray-800 bg-gray-950 p-4">
             <div className="flex items-center gap-3">
               <Image
                 src="/Logo.png"
@@ -211,20 +211,20 @@ export function MainDashboardLayout() {
                 height={32}
                 className="rounded"
               />
-              <span className="text-lg font-semibold group-data-[collapsible=icon]:hidden">
+              <span className="text-lg font-semibold text-white group-data-[collapsible=icon]:hidden">
                 PeanechPhone
               </span>
             </div>
           </SidebarHeader>
 
           {/* Sidebar Content - Scrollable */}
-          <SidebarContent>
-            <SidebarGroup>
-              <SidebarGroupContent>
+          <SidebarContent className="bg-gray-950">
+            <SidebarGroup className="bg-gray-950">
+              <SidebarGroupContent className="bg-gray-950">
                 <SidebarMenu>
                   {navigationItems.map((item) => (
                     <SidebarMenuItem key={item.title}>
-                      <SidebarMenuButton asChild>
+                      <SidebarMenuButton asChild className="text-white hover:bg-gray-700 hover:text-white data-[active=true]:bg-gray-700">
                         <a href={item.url} className="flex items-center gap-3">
                           <item.icon className="h-4 w-4" />
                           <span>{item.title}</span>
@@ -238,24 +238,24 @@ export function MainDashboardLayout() {
           </SidebarContent>
 
           {/* Sidebar Footer - Sticky at bottom */}
-          <SidebarFooter className="sticky bottom-0 z-10 border-t bg-background p-4">
+          <SidebarFooter className="sticky bottom-0 z-10 border-t border-gray-800 bg-gray-950 p-4">
             <DropdownMenu>
               <DropdownMenuTrigger asChild>
                 <Button
                   variant="ghost"
-                  className="w-full justify-start gap-3 px-2"
+                  className="w-full justify-start gap-3 px-2 text-white hover:bg-gray-800"
                 >
                   <Avatar className="h-8 w-8">
                     <AvatarImage src="https://github.com/shadcn.png" />
                     <AvatarFallback>CN</AvatarFallback>
                   </Avatar>
                   <div className="flex flex-1 flex-col items-start text-sm">
-                    <span className="font-medium">shadcn</span>
-                    <span className="text-xs text-muted-foreground">
+                    <span className="font-medium text-white">shadcn</span>
+                    <span className="text-xs text-gray-400">
                       m@example
                     </span>
                   </div>
-                  <ChevronDown className="h-4 w-4 text-muted-foreground" />
+                  <ChevronDown className="h-4 w-4 text-white" />
                 </Button>
               </DropdownMenuTrigger>
               <DropdownMenuContent align="end" className="w-56">

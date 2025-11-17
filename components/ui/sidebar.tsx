@@ -273,7 +273,9 @@ function SidebarTrigger({
       }}
       {...props}
     >
-      <CircleChevronRight />
+      <CircleChevronRight 
+      className="text-gray-950"
+      />
       <span className="sr-only">Toggle Sidebar</span>
     </Button>
   )
